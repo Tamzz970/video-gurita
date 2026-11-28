@@ -1,0 +1,13 @@
+[
+ {"t": 0.0,  "file": "00-underwater-bed",   "level": "bed",    "loop": true},
+ {"t": 0.3,  "file": "01-fish-swoosh",      "level": "medium"},
+ {"t": 5.1,  "file": "02-water-jet",        "level": "accent"},
+ {"t": 6.2,  "file": "02-bubble-stream",    "level": "quiet"},
+ {"t": 13.6, "file": "03-heart-stop",       "level": "accent"},
+ {"t": 23.9, "file": "04-heartbeat-two",    "level": "quiet"},
+ {"t": 28.6, "file": "05-blueshimmer",      "level": "quiet",  "trim": 6.0},
+ {"t": 38.9, "file": "06-rock-squeeze",     "level": "medium"},
+ {"t": 42.2, "file": "06-fish-leave",       "level": "quiet"},
+ {"t": 45.6, "file": "07-heartbeat-return", "level": "medium"},
+ {"t": 50.3, "file": "07-sand-crawl",       "level": "quiet"}
+]

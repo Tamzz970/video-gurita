@@ -1,0 +1,23 @@
+{
+  "active": "OctopusHearts",
+  "videos": {
+    "RainCalm": {
+      "fps": 60,
+      "frames": 1354,
+      "audio": "engine/public/rain-calm/voice.mp3"
+    },
+    "WalkDemo": {
+      "fps": 60,
+      "frames": 360
+    },
+    "BubblesDemo": {
+      "fps": 60,
+      "frames": 240
+    },
+    "OctopusHearts": {
+      "fps": 60,
+      "frames": 3255,
+      "audio": "engine/public/octopus-hearts/mix.mp3"
+    }
+  }
+}
