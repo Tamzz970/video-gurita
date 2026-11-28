@@ -44,9 +44,9 @@ jobs:
           T=${{ needs.plan.outputs.frames }}; N=${{ inputs.chunks }}; S=$(( (T + N - 1) / N )); A=$(( ${{ matrix.i }} * S )); B=$(( A + S - 1 )); [ $B -ge $T ] && B=$(( T - 1 ))
           if [ $A -ge $T ]; then echo "potongan kosong"; exit 0; fi
           echo "frames $A-$B"
-          npx remotion render ${{ needs.plan.outputs.comp }} ../chunk-${{ matrix.i }}.mp4 --frames=$A-$B --gl=swangle --concurrency=$(nproc) --muted --codec=h264 --crf=18
+          npx remotion render ${{ needs.plan.outputs.comp }} ../"chunk-${{ matrix.i }}.mp4" --frames=$A-$B --gl=swangle --concurrency=$(nproc) --muted --codec=h264 --crf=18
       - uses: actions/upload-artifact@v4
-        with: { name: chunk-${{ matrix.i }}, path: chunk-${{ matrix.i }}.mp4, retention-days: 3, if-no-files-found: ignore }
+        with: { name: "chunk-${{ matrix.i }}", path: "chunk-${{ matrix.i }}.mp4", retention-days: 3, if-no-files-found: ignore }
   join:
     needs: [plan, render]
     runs-on: ubuntu-latest
