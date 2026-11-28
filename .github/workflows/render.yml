@@ -61,4 +61,4 @@ jobs:
           OUT="${{ needs.plan.outputs.comp }}.mp4"; AU="${{ needs.plan.outputs.audio }}"
           if [ -n "$AU" ] && [ -f "$AU" ]; then ffmpeg -y -i parts/video.mp4 -i "$AU" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest "$OUT"; else cp parts/video.mp4 "$OUT"; fi
       - uses: actions/upload-artifact@v4
-        with: { name: "${{ needs.plan.outputs.comp }}-final", path: "${{ needs.plan.outputs.comp }}.mp4", retention-days: 14 }
+        with: { name: "chunk-${{ matrix.i }}", path: "chunk-${{ matrix.i }}.mp4", retention-days: 3, if-no-files-found: ignore }
